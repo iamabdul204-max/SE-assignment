@@ -1,0 +1,15 @@
+{
+  "30685f2d-9476-43c0-bbfa-c7d459f03b27": {
+    "id": "30685f2d-9476-43c0-bbfa-c7d459f03b27",
+    "full_name": "abdul",
+    "company_name": "nike",
+    "email": "amr094711@gmail.com",
+    "phone": "8618011513",
+    "password_hash": "831d1bfc55766c5c4edb1a30ee0b6496dcb060294609205e45d920b6692186a7",
+    "salt": "2ea409ce31c2799921f242bd84d6cbe1",
+    "status": "approved",
+    "rejection_reason": null,
+    "document_filename": "30685f2d-9476-43c0-bbfa-c7d459f03b27_licence.jpeg",
+    "created_at": "2026-12-19T01:19:00.149092+00:00"
+  }
+}
